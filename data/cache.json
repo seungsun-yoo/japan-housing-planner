@@ -10,7 +10,7 @@
    "asOf": "R8.12.25",
    "snippet": "基準日 R8.12.25 10年 2.765%",
    "ok": true,
-   "at": "2026-12-29T20:03:04.742Z",
+   "at": "2026-12-30T06:39:29.224Z",
    "error": null
   },
   "flat35": {
@@ -25,7 +25,7 @@
    "value": 3.85,
    "snippet": "最頻金利 ※融資率9割以下・新機構団信付 当初5年間 6年目以降 年 2.85 % 年 3.85 % 年 2.53 % 年 3.53 % 年 3.18 % 年 4.18 % ※金融機関の提供する金利で最も多いもの ※当初5年間の金利は、計4ポイントを適用し、年1.0％引き下げられた場合の金利を表示しています。 ポイント",
    "ok": true,
-   "at": "2026-12-29T20:03:04.742Z",
+   "at": "2026-12-30T06:39:29.224Z",
    "error": null
   },
   "mufg_var": {
@@ -39,7 +39,7 @@
    "value": 1.445,
    "snippet": "変動金利 市場金利の変化により金利を見直しします。借入時の金利を抑えたい方におススメです。 【ずーっと一律優遇コース】適用金利 変動金利 年 1.445 % （店頭表示金利 年3.625%） 完済まで店頭表示金利より 年▲2.18% です。固定金利に変更後も、引下幅は変わりません。 固定金利 選択した固定期間の金利・返",
    "ok": true,
-   "at": "2026-12-29T20:03:04.742Z",
+   "at": "2026-12-30T06:39:29.224Z",
    "error": null
   },
   "jibun_var": {
@@ -51,9 +51,9 @@
    "keyword": "変動金利",
    "pick": 0,
    "value": 1.68,
-   "snippet": "変動金利 全期間引下げプラン＜12月にお借り入れの場合＞ 金利重視の方 一般団信限定金利 （特約なし） 年 1.680 ％ 保障重視の方 がん50％保障団信 （特約あり） 年 1.734 ％ 2026/12/30 現在 51歳以上のお客さまの金利 金利の詳細はこちら 物件価格の80％超でお借り入れの場合、表示の金利に年",
+   "snippet": "変動金利 全期間引下げプラン＜1月にお借り入れの場合＞ 金利重視の方 一般団信限定金利 （特約なし） 年 1.680 ％ 保障重視の方 がん50％保障団信 （特約あり） 年 1.734 ％ 2026/12/30 現在 51歳以上のお客さまの金利 金利の詳細はこちら 物件価格の80％超でお借り入れの場合、表示の金利に年0",
    "ok": true,
-   "at": "2026-12-29T20:03:04.742Z",
+   "at": "2026-12-30T06:39:29.224Z",
    "error": null
   },
   "mufg_fix10": {
@@ -64,10 +64,10 @@
    "url": "https://www.bk.mufg.jp/kariru/jutaku/yuuguu/index.html",
    "keyword": "固定10年",
    "pick": 0,
-   "value": 3.59,
-   "snippet": "固定10年 年 3.59 % （店頭表示金利 年6.37%） 固定20年 年 4.32 % （店頭表示金利 年8.05%） 当初固定期間終了後は、固定3年はその時点の店頭表示金利より 年▲1.80% 、固定10年・固定20年はその時点の店頭表示金利より 年▲1.55% です。 全期間固定金利 完済までの金利・返済額を確",
+   "value": 3.43,
+   "snippet": "固定10年 年 3.43 % （店頭表示金利 年6.21%） 固定20年 年 4.20 % （店頭表示金利 年7.93%） 当初固定期間終了後は、固定3年はその時点の店頭表示金利より 年▲1.80% 、固定10年・固定20年はその時点の店頭表示金利より 年▲1.55% です。 全期間固定金利 完済までの金利・返済額を確",
    "ok": true,
-   "at": "2026-12-29T20:03:04.742Z",
+   "at": "2026-12-30T06:39:29.224Z",
    "error": null
   }
  },
@@ -469,16 +469,155 @@
    "mufg_var": 1.445,
    "jibun_var": 1.68,
    "mufg_fix10": 3.59
+  },
+  {
+   "at": "2026-12-30T06:39:29.224Z",
+   "jgb10": 2.765,
+   "flat35": 3.85,
+   "mufg_var": 1.445,
+   "jibun_var": 1.68,
+   "mufg_fix10": 3.43
   }
  ],
  "news": [
   {
-   "title": "2027年の為替見通し 160円台前半がピーク、2027年後半に向けて円高方向へ 野村證券・後藤祐二朗 - 野村證券",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YWFpicjRiRWxieFNXbEhZYnlpZ0YwYkJMZHM4UFRPQlo3M2p0Z2VoU1dyeldrNTlLVF9CQjhxTENMQUtEY0VzVmxTYThVYWpUY0xnNGRPQXU4VnhOS1VF?oc=5",
-   "source": "野村證券",
-   "feed": "日銀 利上げ",
-   "date": "2026-12-29T16:15:02.000Z",
+   "title": "ベトナム不動産はなお底値探り 在庫13万7,400件、住宅ローン金利13〜15％ - https://access-online.net/",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNODBsZGJWUHVQSF9jaG0yNW9iZmY5eXdpbTUzYVBHOEotdTE0T19ZeXpSVlU5TFg4a0VmVUdqOUpVbGtXaklFck12UkE5b0VfajAzUmQtQThmRmpQV1ZCclpUc1hZTUNHME9vLUZ1S0xITDU3UTNLOTFINk9Cc2I3Ug?oc=5",
+   "source": "https://access-online.net/",
+   "feed": "住宅ローン 金利",
+   "date": "2026-12-30T02:19:32.000Z",
+   "tags": [
+    "대출"
+   ]
+  },
+  {
+   "title": "決済動向（11月）",
+   "link": "http://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf",
+   "source": "日本銀行 新着",
+   "feed": "日本銀行 新着",
+   "date": "2026-12-30T02:00:00.000Z",
    "tags": []
+  },
+  {
+   "title": "新築マンションの超短期転売に「52％課税」…利益3,000万円なら〈＋390万円の負担増〉でも価格下落は遠い？2027年度税制改正で変わる不動産市場の行方（THE GOLD ONLINE（ゴールドオンライン）） - Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZOW12aF90YzdJbkJ4bUxvcGtucERURG9HeUF2a2pQZkN1VFBiOVhacGxodzJTQ2dsN18wSkJBdGUxejNQUkZOa09rYkxPb2R3ek5Tbmg0WDl4X2hzT0VISjFIbTNPNG9YLXpOY2hzZVBBMlBNbFpkZXRKUWdCSFk?oc=5",
+   "source": "Yahoo!ニュース",
+   "feed": "マンション価格",
+   "date": "2026-12-30T01:00:35.000Z",
+   "tags": [
+    "맨션",
+    "정책"
+   ]
+  },
+  {
+   "title": "日銀の利上げに不動産価格の上昇、住宅ローン減税・iDeCoの拡充も…2026年の不動産・金融・税制・資産運用・相続を振り返る - Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSVjR6RGxmWjlDOGpsbzUwYWF2RHd3cWtLQ2pXXy1OTFpYOG11NGlSdThMTzcxZ0VrTmJGVk1PWldXNVVBQWNFTXlBYnBobXNyMkNUdHd3a2tuU2ZqV0I3cHVpY3dtbmxPMndIaWpOdHQwVUZjNnVId21YM18zUlU?oc=5",
+   "source": "Yahoo!ニュース",
+   "feed": "日銀 利上げ",
+   "date": "2026-12-30T00:30:37.000Z",
+   "tags": [
+    "금리↑",
+    "일본은행",
+    "대출",
+    "정책"
+   ]
+  },
+  {
+   "title": "住宅ローン3000万円、金利差0.5ポイントで借り換えると得？ 諸費用90万円を回収できる？ [資産運用] All About - All About（オールアバウト）",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Id2RHMmp5NldBRW5vZHE1b25vY3JOUmRueTFlM2U2TW5zcGJrRnZCMUlWekpEa1gyS0NQZm9yTnp0ZndhVVQ2SlpMVEE?oc=5",
+   "source": "All About（オールアバウト）",
+   "feed": "住宅ローン 金利",
+   "date": "2026-12-30T00:00:08.000Z",
+   "tags": [
+    "대출"
+   ]
+  },
+  {
+   "title": "NYの視点：米10月住宅価格指数、インフレ調整後の価格は下落基調もローン金利上昇で来年も住宅市場は低迷か - ｄメニューニュース",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUnk3a2hnUUEtc2hXSGhBb1o1X3R4YzRkS2s1TGVIeXYzTDA1aTh1dzVwdkdySVpjRGxrTUU3d3RjVEN0c0kwZFJWUjhPVHhBb3cwLWhwYkNISElEbGFRYlg2V0JjeExyYzNRczRYMlV0Y3B5OTRwSGRSdHh6UHo2QW52ZmFBSTjSAYwBQVVfeXFMTkNKSk1GcTk4cTJkRVBrclYxNXNRRXB4R1l3UTQ0bGxZRWpLMjktMl9xM21Ba1JPbkc4cHdybzhXemQ2bDJwZFEzTlRONmhJNDFnOENYa3UtMktjUUYxblZLMEJUSXZWTEE2RDNuQnlUVWtxMlg3M2JwWXVOUG5CQVJUVjZWRkM1cGdteVQ?oc=5",
+   "source": "ｄメニューニュース",
+   "feed": "住宅ローン 金利",
+   "date": "2026-12-29T23:19:26.000Z",
+   "tags": [
+    "금리↑"
+   ]
+  },
+  {
+   "title": "実質GDP成長率がマイナスなのに「利上げ」を加速する日銀の“謎理論”（ダイヤモンド・オンライン） - Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nLTQ0bE9Id1ZWWDNHX1gta2JzR1dGTk50MGxydTRjWFJHVlBiVDNLTUpJWUV1OVQ5cUlpRnFaS0kzUWwwOHpIcE1NMTZGNUJVU1lHQzl5bEhyb2RLTHg1dGlOOXlmNFFrTGdnTjNKRm5NUkVZS3V4dVJtWlI1TlE?oc=5",
+   "source": "Yahoo!ニュース",
+   "feed": "日銀 利上げ",
+   "date": "2026-12-29T22:42:17.000Z",
+   "tags": [
+    "금리↑",
+    "일본은행"
+   ]
+  },
+  {
+   "title": "東京都心や人気エリアで中古マンション在庫が増加傾向。同エリア内でも物件ごとの流動性格差が鮮明化 - リヴプラス",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DZ0twUjZvblhsblBJRXhGWXY1TzNhQ21BU09Vei1uVUJxdEMtSzcwdExZTGkwMWRkQjlSTC1KZkJ4Q1FncExFS29XeERKb3h5aFE?oc=5",
+   "source": "リヴプラス",
+   "feed": "中古マンション",
+   "date": "2026-12-29T22:34:15.000Z",
+   "tags": [
+    "맨션"
+   ]
+  },
+  {
+   "title": "全国屈指の地価上昇率 長野県のリゾート地 熱気と困惑【2027年 信濃毎日新聞のコンテンツ】 - 信濃毎日新聞デジタル",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTSFFDdnJzZU1qdE45YlVKRWpiMkl5clhxaDNJVWJVX3JfS3hpZGhwZDlibEFvcm1qQXRfcUwwRURsWEsxaDhpVUpXUzh5Y2VtMGpEYVAwdlk5VXVPeWZmZjBrc1cycGhZY1V2X2RISW8?oc=5",
+   "source": "信濃毎日新聞デジタル",
+   "feed": "地価",
+   "date": "2026-12-29T21:01:00.000Z",
+   "tags": [
+    "금리↑",
+    "지가"
+   ]
+  },
+  {
+   "title": "住宅ローン金利上昇でどうなる「持ち家vs賃貸」論争、不動産Gメンが明かすマイホーム購入の落とし穴(1/5) - JBpress",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uM1Z3TE00VlBjUkttMmQzXzlaNTRNYy0zZllMdU9TbW1rYUlXYjB1bjdWcXNyU1NlNnZFbVFnMFZyWmxWajBVOGxjTmY4Ul9kWEpscVBn?oc=5",
+   "source": "JBpress",
+   "feed": "住宅ローン 金利",
+   "date": "2026-12-29T21:00:00.000Z",
+   "tags": [
+    "금리↑",
+    "대출"
+   ]
+  },
+  {
+   "title": "住宅ローン金利上昇でどうなる「持ち家vs賃貸」論争、不動産Gメンが明かすマイホーム購入の落とし穴 - ライブドアニュース",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBILWdUbWlWT2pfSmxCbjZLNlFVRDJPcExBbHJ1Zkx1ZjgwTndidlA5bEtkNXEwWER2S19CUnZTaWVIUVFhM2p3dG9VTExNZWFEWUVRaDlvUEFpa0ZDN1lN?oc=5",
+   "source": "ライブドアニュース",
+   "feed": "住宅ローン 金利",
+   "date": "2026-12-29T21:00:00.000Z",
+   "tags": [
+    "금리↑",
+    "대출"
+   ]
+  },
+  {
+   "title": "「日本国債、日銀利上げで金利低下 金融政策の信頼回復」 海外債券運用責任者に聞く - 日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWGRJSnpCQlBwQWtRX29LdWRyWWhwVXVsalpwSjFpV0tpckpmSER3Z2tIMkZTNE1ZREd3SU8zUVczUW9SbjlqYVF6OVpCU0M0endHMEZ3Z1JwQVZrWF85RE1fMzNOU3V6WTBVeUhMMWZUOFBkTW1qYzREOXBoQkRHenNsbG1URmo5bkMyN0VrQU1oQkZ2RldmUm9BSjVMLWVVWWpr?oc=5",
+   "source": "日本経済新聞",
+   "feed": "日銀 利上げ",
+   "date": "2026-12-29T20:00:00.000Z",
+   "tags": [
+    "금리↑",
+    "금리↓",
+    "일본은행"
+   ]
+  },
+  {
+   "title": "米国10月住宅価格は前年比1.9%上昇もインフレに劣後、住宅ローン金利高止まりが買い意欲を抑制 - BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2dFVJM3NONkM4OERBOTVWbGl6V01PazZoVGhXNUFnUWhJbWx1YnlRbzZneXVwb2dBUFJmbnBUNDhiVGNNQk5hM3h3UnNSX0pxUmJyeWhxSzNwbmdRdXN1dl85d2w2Ql8yNFRza0YxQ0NDZkJH?oc=5",
+   "source": "BigGo ファイナンス",
+   "feed": "住宅ローン 金利",
+   "date": "2026-12-29T15:05:00.000Z",
+   "tags": [
+    "금리↑",
+    "대출"
+   ]
   },
   {
    "title": "「日銀短観」から探る、利上げが設備投資に与える影響 経済統計の見方 野村證券・伊藤勇輝 - 野村證券",
@@ -492,9 +631,9 @@
    ]
   },
   {
-   "title": "2027年の長期金利は再び3％台へ？ 住宅ローン3000万円の返済額と個人向け国債への影響(あるじゃん（All About マネー）) - Yahoo! JAPAN",
+   "title": "2027年の長期金利は再び3％台へ？ 住宅ローン3000万円の返済額と個人向け国債への影響(あるじゃん（All About マネー）) - Yahoo!ファイナンス",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd0FYdEQyUlpOQ0RsbHBMSVFiekJ0VkFxQ3IwWF9nMEFsZDlodXhxUU9RdUIyTFJjNmdCZTNnUE93VVJtYmxlNTdjRzVSaHMtMGVYLThkWEZlSnpnQWlXSHNyRzNwXzhWS1c2bW9lZWh6RW1vcmF2bVVlTGo3M2dIeTdFaUZzLUE?oc=5",
-   "source": "Yahoo! JAPAN",
+   "source": "Yahoo!ファイナンス",
    "feed": "住宅ローン 金利",
    "date": "2026-12-29T11:30:00.000Z",
    "tags": [
@@ -643,19 +782,19 @@
    ]
   },
   {
-   "title": "毎月10万円返済でも借金が161万円増える…変動金利で家を買った人が知らない｢一見ありがたいルール｣の名前 - Yahoo!ニュース",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzdnZ4YjBiN1J1cUJRS0JOdDNtWjh1R1hZcXNmbTFJNHVkS3ZmRmV2Q1R3S3ZLSElPNVNHZFlOUTlSRE5LRUtNbUtNdWxDZGQ4bzVqNWxDckFZQktvZFZNZGZNdThrNjFOT205Tk0xdmpXa0JXazJDSUV4ODBtRXM?oc=5",
-   "source": "Yahoo!ニュース",
+   "title": "毎月10万円返済でも借金が161万円増える…変動金利で家を買った人が知らない｢一見ありがたいルール｣の名前 - PRESIDENT Online（プレジデントオンライン）",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRNUFPMHBwa3ctUWd6cFJRdjNyMWZKd2tJcWd3VDBMNTBHSnpWNjNIeS1vcU1Td1pzNHNMME9RTGcxOERta2VoM3EtRnU3SGFNd0QyVkxyeXk?oc=5",
+   "source": "PRESIDENT Online（プレジデントオンライン）",
    "feed": "住宅ローン 金利",
-   "date": "2026-12-28T22:15:42.000Z",
+   "date": "2026-12-28T22:00:00.000Z",
    "tags": [
     "대출"
    ]
   },
   {
-   "title": "マンションが700万円値下がりしても返済負担は増える？ 住宅ローン金利上昇で変わるマイホーム購入の常識 - ライブドアニュース",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QcnRYaXRNU1lWWW9DdmZfdVJqSE1HSWp3RUduV3NVeV9RalRISXpLNk9fUENuMFQtcEt4eVExaUl3VlRuS0YxWjdQOThQVF9fck1ic1FJTklsNU40cmpz?oc=5",
-   "source": "ライブドアニュース",
+   "title": "マンションが700万円値下がりしても返済負担は増える？ 住宅ローン金利上昇で変わるマイホーム購入の常識(2/6) - JBpress",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjRTJyMTM4N05vTTdfcWhqeERYcWl5QVVZRGxKYjE3UGxyNnkyd3JJOWRhNTBDaDlYMXhQUjZOTml1bUNzbjBVX0lydkFjbkZKQ3JXajJSTTEwX3dzekZr?oc=5",
+   "source": "JBpress",
    "feed": "住宅ローン 金利",
    "date": "2026-12-28T21:00:00.000Z",
    "tags": [
@@ -665,9 +804,9 @@
    ]
   },
   {
-   "title": "マンションが700万円値下がりしても返済負担は増える？ 住宅ローン金利上昇で変わるマイホーム購入の常識(2/6) - JBpress",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjRTJyMTM4N05vTTdfcWhqeERYcWl5QVVZRGxKYjE3UGxyNnkyd3JJOWRhNTBDaDlYMXhQUjZOTml1bUNzbjBVX0lydkFjbkZKQ3JXajJSTTEwX3dzekZr?oc=5",
-   "source": "JBpress",
+   "title": "マンションが700万円値下がりしても返済負担は増える？ 住宅ローン金利上昇で変わるマイホーム購入の常識 - ライブドアニュース",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QcnRYaXRNU1lWWW9DdmZfdVJqSE1HSWp3RUduV3NVeV9RalRISXpLNk9fUENuMFQtcEt4eVExaUl3VlRuS0YxWjdQOThQVF9fck1ic1FJTklsNU40cmpz?oc=5",
+   "source": "ライブドアニュース",
    "feed": "住宅ローン 金利",
    "date": "2026-12-28T21:00:00.000Z",
    "tags": [
@@ -822,6 +961,17 @@
    "tags": []
   },
   {
+   "title": "日銀利上げ「主な意見」公表利上げに”前向き意見”「利上げを見送るリスクは大きい｣ - ABEMA",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wS0tiLVVON3lEM1NPYXExUEpRT0pIei1ST2xTQlQ1Z1ItRHZoMkRiVnhyN2Zvb3pFMWxHV295NE02d1VubExUaFFDaEFmbVVWRWVDdEZ5ZGV2RDg?oc=5",
+   "source": "ABEMA",
+   "feed": "日銀 利上げ",
+   "date": "2026-12-28T07:33:30.000Z",
+   "tags": [
+    "금리↑",
+    "일본은행"
+   ]
+  },
+  {
    "title": "円安、一時162円台後半に 米追加利上げ観測とキューバ攻撃で - 朝日新聞",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SSGdVTEFwMURPcnIyT0pqVVU0QnJvNFBhN2hxNzJqN3kyV1JQMTBPQVdyTmMwOW9xLWhsYUJrRGlGT2lWaUl2X2g1QlRmMlZiMW9CczNjaUVwa3RzV29aaHRVWTJCYTA?oc=5",
    "source": "朝日新聞",
@@ -919,9 +1069,9 @@
    ]
   },
   {
-   "title": "日銀利上げ見送り観測、金利株と円に思惑【今日の市場はどう動いた？】 - Yahoo! JAPAN",
+   "title": "日銀利上げ見送り観測、金利株と円に思惑【今日の市場はどう動いた？】 - Yahoo!ファイナンス",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VaDBINWpQeHdIbTYtNWpycWhIMnBfeV9ubmNheUlJUldhd3V5bzZzWWd3V2xpYWQxSWs5MG52MDF1ck5DdXVKYTl1U0QzR0JyZTRqdFNBT3pPNFhuUjBwMVBWNUw?oc=5",
-   "source": "Yahoo! JAPAN",
+   "source": "Yahoo!ファイナンス",
    "feed": "日銀 利上げ",
    "date": "2026-12-28T03:04:11.000Z",
    "tags": [
@@ -996,7 +1146,7 @@
    ]
   },
   {
-   "title": "日銀 物価上振れリスクに警戒感 先行きも利上げ必要 | NHKニュース | 日本銀行（日銀）、金融、金利 - NHKニュース",
+   "title": "日銀 物価上振れリスクに警戒感 先行きも利上げ必要 - NHKニュース",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zWHRoeVp5S1ZjanJ0RjlyRHFoUkN0bFZSSWg3VDhmVVlCVHZSNFdmR1JPWG5XQ3BURW5ISFotUVlJRmZlM056cF91V0Y3RkNWajlLNmFQbWZleGE1dzA4?oc=5",
    "source": "NHKニュース",
    "feed": "日銀 利上げ",
@@ -1007,7 +1157,7 @@
    ]
   },
   {
-   "title": "日銀 物価上振れリスクに警戒感 先行きも利上げ必要 - NHKニュース",
+   "title": "日銀 物価上振れリスクに警戒感 先行きも利上げ必要 | NHKニュース | 日本銀行（日銀）、金融、金利 - NHKニュース",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zWHRoeVp5S1ZjanJ0RjlyRHFoUkN0bFZSSWg3VDhmVVlCVHZSNFdmR1JPWG5XQ3BURW5ISFotUVlJRmZlM056cF91V0Y3RkNWajlLNmFQbWZleGE1dzA4?oc=5",
    "source": "NHKニュース",
    "feed": "日銀 利上げ",
@@ -1026,6 +1176,14 @@
    "tags": [
     "일본은행"
    ]
+  },
+  {
+   "title": "2027年の為替見通し 160円台前半がピーク、2027年後半に向けて円高方向へ 野村證券・後藤祐二朗 - 野村證券",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YWFpicjRiRWxieFNXbEhZYnlpZ0YwYkJMZHM4UFRPQlo3M2p0Z2VoU1dyeldrNTlLVF9CQjhxTENMQUtEY0VzVmxTYThVYWpUY0xnNGRPQXU4VnhOS1VF?oc=5",
+   "source": "野村證券",
+   "feed": "日銀 利上げ",
+   "date": "2026-12-28T02:00:00.000Z",
+   "tags": []
   },
   {
    "title": "日銀、利上げ見送り「リスク大きい」 円安進行で物価上振れ警戒 12月会合意見 - ニッキンONLINE",
@@ -1359,16 +1517,6 @@
    ]
   },
   {
-   "title": "2027年の視点：住宅価格下落リスクと金利上昇、家計への影響を読む＝大槻奈那氏 - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVUJfVkxzOS1wN1BfWTVNQ1E2Z2VOWXhiN0xoN3VlWVVySlJieDN3VmJuU0RFUk4zSlluMDZTcDNBYWF5X283Zy1HTHhUbnpYV3FtdFY5TDBzTXdNTnhnUzhJSi03bGR2d3Vfd3ZvLWVsbV9OOEQ3Z1QzNHZFY1F5UUJvdFJzSnEyOXVMMkR3?oc=5",
-   "source": "Reuters",
-   "feed": "住宅ローン 金利",
-   "date": "2026-12-27T08:00:00.000Z",
-   "tags": [
-    "금리↑"
-   ]
-  },
-  {
    "title": "中東リスクで「新築が建たない」×日銀の「利上げ」…不動産市場激変期に、“中古アパート”が再脚光を浴びる理由 - Yahoo!ニュース",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaWkdfQVBJZ01mRy1KNEZYQkZod2luaTNabGJyQjBuZGt1ekY5NVBSWnFyMDBDOXRzSW42TXlyQWRFNTdyZFF3dzJJbTlRaWxkNTFKZTdGT2gyMi1mN1loNzduMHlHcVYwMm84M0JvYUF4Q2dHTmpTSEo3ZGxUZWs?oc=5",
    "source": "Yahoo!ニュース",
@@ -1607,6 +1755,16 @@
    "date": "2026-12-25T23:00:00.000Z",
    "tags": [
     "대출"
+   ]
+  },
+  {
+   "title": "2027年の視点：住宅価格下落リスクと金利上昇、家計への影響を読む＝大槻奈那氏 - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVUJfVkxzOS1wN1BfWTVNQ1E2Z2VOWXhiN0xoN3VlWVVySlJieDN3VmJuU0RFUk4zSlluMDZTcDNBYWF5X283Zy1HTHhUbnpYV3FtdFY5TDBzTXdNTnhnUzhJSi03bGR2d3Vfd3ZvLWVsbV9OOEQ3Z1QzNHZFY1F5UUJvdFJzSnEyOXVMMkR3?oc=5",
+   "source": "Reuters",
+   "feed": "住宅ローン 金利",
+   "date": "2026-12-25T22:59:00.000Z",
+   "tags": [
+    "금리↑"
    ]
   },
   {
@@ -2426,6 +2584,16 @@
    ]
   },
   {
+   "title": "売主の「なぜこの価格？」に即答、マンションナビ一括査定に新機能 - PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uWmlwMC0xRWROTUNlWElxdlJaeWtLS29tZEFSTFhuZlZfTUJHNXJaQTJHS29hV3R5bkFZV0E2eDc5ZEl3dUZKdnZmVXdJVFdDczZVWVZZRkxXMlJPQzdDcWVNdTVKd2pEcV80?oc=5",
+   "source": "PR TIMES",
+   "feed": "中古マンション",
+   "date": "2026-12-25T01:00:03.000Z",
+   "tags": [
+    "맨션"
+   ]
+  },
+  {
    "title": "東京消費者物価は18カ月ぶり3%台、3月の日銀利上げ正当化の見方も | TBS CROSS DIG with Bloomberg - TBS NEWS DIG",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MV3gyeDkybUU5Y1QxczBNTU5Bb3lUQk11N0hOWFl4VjAwbU9qLXJHZUlDSnZfYTl5WVRIUWVfbkcxaVZ6Wk9IbUVrTzlPeTVCNlVDMmZ5bEdkbGlDMGNmbHBpTV9ZWkE?oc=5",
    "source": "TBS NEWS DIG",
@@ -2607,9 +2775,9 @@
    ]
   },
   {
-   "title": "日銀 年明け“追加利上げ”は 総裁「AIが判断のポイント」 - テレ朝NEWS",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsbVI2QnVFaUFMQmI0U0JCLWlERUhuSUM1NGFETFQ5NzlPS0ZrY0RSOFI0SVhfR3ZvNVY0R1MybTJaeXpJWlczRVp0N091RkFGcEI3eTBOZ0Y0NFA3UGtQcFdiVE5NY1ZXRTg4QW56RWZDdw?oc=5",
-   "source": "テレ朝NEWS",
+   "title": "日銀 年明け“追加利上げ”は 総裁「AIが判断のポイント」 - khb東日本放送",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lMUpjOGtwWGxLQU1tMF84ZlZhZFVCRU4ta3ZWLU1YeVNRRkxuQWd6cERPdUhIRS1acnc1V20xOWZqcDlUTm4zOUVISmU4WGc?oc=5",
+   "source": "khb東日本放送",
    "feed": "日銀 利上げ",
    "date": "2026-12-24T09:31:57.000Z",
    "tags": [
@@ -4323,18 +4491,6 @@
    ]
   },
   {
-   "title": "【日銀追加利上げ】住宅ローンを「変動金利」で借りた人に、これから起きること（ダイヤモンド・オンライン） - Yahoo!ニュース",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90ZjNtM1ctT2VHc3Azd0t1bTFCamZ6VXNfZGFOeHA0Vy13MzhQUVg0SFFOWHB0ZGNxWmp3OURTTk50dEZfWDh0c1gyemJ3RHhqU21FWlpRV1FiYjQ1akJDTHN6T25hNWVPT1JhRGppNmhMWXhKcWwtSnpvekVOdDQ?oc=5",
-   "source": "Yahoo!ニュース",
-   "feed": "住宅ローン 金利",
-   "date": "2026-12-21T08:00:00.000Z",
-   "tags": [
-    "금리↑",
-    "일본은행",
-    "대출"
-   ]
-  },
-  {
    "title": "日銀、政策金利1.5％に引き上げ決定 野村證券は2027年3月の利上げ後、据え置きを予想 野村證券・森田京平 - 野村證券",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6MHdEcnRibmp1Rjh0WWlWazMtT0toanhzQkRYUDNvWVFxRkJWSWlOakRNLTAtNEJ5NC1ocnA5OWJUVklxNzc1QlIyOXp4c0FrQUl3UkdtVWowa09sSDlB?oc=5",
    "source": "野村證券",
@@ -4346,9 +4502,9 @@
    ]
   },
   {
-   "title": "日銀利上げ、実体経済に金利が与える影響を丁寧に注視＝城内経財相 - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ2dfMU1XMnFFaGhtZG1seVg2bzdaekQydE1mckpzTnFURWxmTy14a2U4bnRoUTBZb0FRYUNhNTNQMndwNlN6VEY0NGs2dGVqYmVoRlh1Qm9aLTNKZmpTclZ2Z1ZVaXB5T2RmSkozV1VSTnotUE44eWlsdUp0OUFLNGM5RUF4OXA4MEZHTzI2bFU?oc=5",
-   "source": "Reuters",
+   "title": "〈社説〉日銀の利上げ 暮らしの負担見定めて - 東京新聞",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NR0NPcXJ4NHNfeVNoajB2bXl5OFQzMjVkcENXejhWaWlEczl2Q0llMXlKU1dzdDU5SlJGWk1KaUJLZmRHd2J3QVVIenFQeXN3Q2Fz?oc=5",
+   "source": "東京新聞",
    "feed": "日銀 利上げ",
    "date": "2026-12-21T08:00:00.000Z",
    "tags": [
@@ -4377,6 +4533,16 @@
    ]
   },
   {
+   "title": "東京23区中古マンション価格、半年下落 都心値下げ率リーマン後超す - 日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCMjMyZ0FoYmcyd3BNSEhkb0ZUWXlUa0xSVGl1QnA1d0NWWHBJV0s0cGhDNGcxR3R6YzR2dUVJY1d6TWNBSU1XTEZWMWRBV3hnUUNkQ284RXo5Zk5tcnZ6X09NNjAxVmlYaEdDWA?oc=5",
+   "source": "日本経済新聞",
+   "feed": "中古マンション",
+   "date": "2026-12-21T08:00:00.000Z",
+   "tags": [
+    "맨션"
+   ]
+  },
+  {
    "title": "【梅田駅30分以内】中古マンション価格相場が安い駅ランキング2026年！TOP20はALL3000万円以下 (SUUMOジャーナル) - Yahoo!ニュース",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbTBaS0hoRmwtaFFpeWNSNVRacTFCdi1KbVhacTVNTVBhWVBxMW11RlhOakJfVE1WNm5CME1QbGtPOXVBX29VY3NoSm5RbzRKZ2ltbW1yTW5pcDVZa3BrQUZHUml2S3lfcERLUV82RVJmSE93eHA0YWVPRjQxbUp4MUJreTNnU3BzdzNRT2xR?oc=5",
    "source": "Yahoo!ニュース",
@@ -4394,6 +4560,29 @@
    "date": "2026-12-21T08:00:00.000Z",
    "tags": [
     "맨션"
+   ]
+  },
+  {
+   "title": "【日銀追加利上げ】住宅ローンを「変動金利」で借りた人に、これから起きること（ダイヤモンド・オンライン） - Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90ZjNtM1ctT2VHc3Azd0t1bTFCamZ6VXNfZGFOeHA0Vy13MzhQUVg0SFFOWHB0ZGNxWmp3OURTTk50dEZfWDh0c1gyemJ3RHhqU21FWlpRV1FiYjQ1akJDTHN6T25hNWVPT1JhRGppNmhMWXhKcWwtSnpvekVOdDQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "feed": "住宅ローン 金利",
+   "date": "2026-12-21T08:00:00.000Z",
+   "tags": [
+    "금리↑",
+    "일본은행",
+    "대출"
+   ]
+  },
+  {
+   "title": "日銀利上げ、実体経済に金利が与える影響を丁寧に注視＝城内経財相 - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ2dfMU1XMnFFaGhtZG1seVg2bzdaekQydE1mckpzTnFURWxmTy14a2U4bnRoUTBZb0FRYUNhNTNQMndwNlN6VEY0NGs2dGVqYmVoRlh1Qm9aLTNKZmpTclZ2Z1ZVaXB5T2RmSkozV1VSTnotUE44eWlsdUp0OUFLNGM5RUF4OXA4MEZHTzI2bFU?oc=5",
+   "source": "Reuters",
+   "feed": "日銀 利上げ",
+   "date": "2026-12-21T08:00:00.000Z",
+   "tags": [
+    "금리↑",
+    "일본은행"
    ]
   },
   {
@@ -4478,181 +4667,10 @@
     "금리↑",
     "일본은행"
    ]
-  },
-  {
-   "title": "日銀、１２月の利上げを受け、来年の注目点は何か - ピクテ・ジャパン",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OZ2RrTXZ3UUhWM0tDbEwyXzgwel9sN1FUQXBJVjdIZUI1YzFUNFhQb1FIeTBENm9CTmdmd19mMWxiNU8xUVAtT3dtX3JQTmVWWnJGM2N4LUhhSDJUS3FWak5vU0NfVGRvc09EVWluU3d0RXNORWFIcFpDeHJ5VW8?oc=5",
-   "source": "ピクテ・ジャパン",
-   "feed": "日銀 利上げ",
-   "date": "2026-12-21T06:36:55.000Z",
-   "tags": [
-    "금리↑",
-    "일본은행"
-   ]
-  },
-  {
-   "title": "【アットホーム調査】首都圏における「中古マンション」の価格動向（2026年11月） - 時事ドットコム",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQMFVNaEhzUHMyaHJONnplM1F4cTZiWDd3QkQtOU5yNGtDRTctb1R4UlV1TFRmSDUyY3NNMUV0dlMxMFFYRml1elpPckhYd212S3Z1RVNaMjZGZWNhNTdkblRqM0VldDBPRmZV?oc=5",
-   "source": "時事ドットコム",
-   "feed": "中古マンション",
-   "date": "2026-12-21T06:16:00.000Z",
-   "tags": [
-    "맨션"
-   ]
-  },
-  {
-   "title": "【2026年総括＆2027年予測】リアークスファインド、中古マンション市場の「価格判断」調査レポートを発表 - PR TIMES",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Ua0dCbXQyVU1fdE5neGZMR3hubEU0cGU1aDE3OTdtS2lYcWFRV05sSG1lcExQR3RIMF9kb0d2REIzdWhyeXM3ODg5X3BwWjBtQTh3YTFFTDBsZUdlUUh4WW9EdXA5ckk5WnNV?oc=5",
-   "source": "PR TIMES",
-   "feed": "中古マンション",
-   "date": "2026-12-21T06:10:01.000Z",
-   "tags": [
-    "맨션"
-   ]
-  },
-  {
-   "title": "金融経済調査および統計作成事務に関する「短期リサーチスタッフ」の募集について",
-   "link": "http://www.boj.or.jp/about/recruit/rec261221a.htm",
-   "source": "日本銀行 新着",
-   "feed": "日本銀行 新着",
-   "date": "2026-12-21T06:00:00.000Z",
-   "tags": []
-  },
-  {
-   "title": "国内金利、上昇に転じる 日銀の利上げ継続観測で下げ止まり - 日本経済新聞",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pdnhEMGdXMV9KenViUzdWeEJOc2pPNHhVMFEzalFHNVItSHMtcUF5ZHFZdXZFQ2gxZWFKOTQxTlJmZUFmZkZRaVFZWm52UnliNkx5eFFHUFRWVXM5elVQSlU4QUpWcXRuaHRwSA?oc=5",
-   "source": "日本経済新聞",
-   "feed": "日銀 利上げ",
-   "date": "2026-12-21T05:54:17.000Z",
-   "tags": [
-    "금리↑",
-    "일본은행"
-   ]
-  },
-  {
-   "title": "首都圏中古マンション、２年７カ月ぶり下落＝都心部の下げが響く―１１月 - 時事通信ニュース",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aN0J5V2NTUzlnMEhvbzF2MHFvRWhLbURDdzFaTGoxZWxySE5tV2Q2WWhHVmJMNVF3WnNoLUMyRl9jTmtMTkVVZGJ1NXNJX29xbFBmbQ?oc=5",
-   "source": "時事通信ニュース",
-   "feed": "中古マンション",
-   "date": "2026-12-21T05:40:00.000Z",
-   "tags": [
-    "맨션"
-   ]
-  },
-  {
-   "title": "東京23区の中古マンション価格、「下落局面入り」＝東京カンテイ - ニューズウィーク日本版",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tZ01QZm45VXdxN2ZwTnN3V0VQOHhhVGVEZDZQREZqMDhUQmxsYUlrUzdzR0x0NGl2MzA1TmZRQ2dvano3SDVZT081OFNMdjgzR2pQTjhVTzNpc3VfQmsxd0V1ekRiWGM?oc=5",
-   "source": "ニューズウィーク日本版",
-   "feed": "中古マンション",
-   "date": "2026-12-21T05:38:00.000Z",
-   "tags": [
-    "맨션"
-   ]
-  },
-  {
-   "title": "【記者会見】植田総裁（12月18日分）",
-   "link": "http://www.boj.or.jp/about/press/kaiken_2026/kk261221a.pdf",
-   "source": "日本銀行 新着",
-   "feed": "日本銀行 新着",
-   "date": "2026-12-21T05:10:00.000Z",
-   "tags": [
-    "일본은행"
-   ]
-  },
-  {
-   "title": "変動金利の住宅ローン、2027年2月に短プラ2.875％へ。固定との差は1年で2.405ポイントに広がった（LIMO） - Yahoo!ニュース",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hU29OeHZISHJxU0lsS2dJWDlYS1V4XzVoekdnVzFIaU1rcG0xYjdVd0dNVGxpdzZwOGowM0pVTEZYbUNPVE9QdmExeE1wOTZhT3JEWmlJWFcwbWx5OVY5VU5mTGtiQXJOTmh1QXV5SlVzN0RFUDdCYTQ3eEdFZW8?oc=5",
-   "source": "Yahoo!ニュース",
-   "feed": "住宅ローン 金利",
-   "date": "2026-12-21T05:02:00.000Z",
-   "tags": [
-    "대출"
-   ]
-  },
-  {
-   "title": "【住宅ローン変動金利】1年で0.695％→1.695％に。残高3500万円なら月々の返済は1万6357円増える？利下げなら下がる？ - LIMO | くらしとお金の経済メディア",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9EdEZOZEJCX2hRYzhKTjZYWDFjSkFQQXlNa0VvU095eVJxYTlpLWkyTHB0SERHdUh1V0VOOXpsYURTRUhQdGMzaGJKbjg?oc=5",
-   "source": "LIMO | くらしとお金の経済メディア",
-   "feed": "住宅ローン 金利",
-   "date": "2026-12-21T05:02:00.000Z",
-   "tags": [
-    "금리↓",
-    "대출"
-   ]
-  },
-  {
-   "title": "変動金利の住宅ローン、2027年2月に短プラ2.875％へ。固定との差は1年で2.405ポイントに広がった (LIMO) - Yahoo!ニュース",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcDk2by02MXB1NlRobnpRRU96cUFfT2VmQldySll0dFN3di0ycEtHVnUxcWotZG5LaTdyVU1iLUVzSHhudUJ2UWR4RXdTQUFxVEVHeTBPemZST2ViRXFUX1BTXzYtZW5IeE1ta2p1VURQZHFYRmt0WmUtakZKcFV2enczZ0hQUDhKYWRVR0Rn?oc=5",
-   "source": "Yahoo!ニュース",
-   "feed": "住宅ローン 金利",
-   "date": "2026-12-21T05:02:00.000Z",
-   "tags": [
-    "대출"
-   ]
-  },
-  {
-   "title": "「マンションレビュー」2026年11月 全国 駅別 中古マンション価格／騰落率ランキングを発表 - valuepress",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BRkhUblp4WXZXblRoaDNrWGxiVm1OLUxFR1A2cENRd2NET1pUQXZuajlxeFlmbmpZaWxkeDc4VUVjV1J2UTVxc09OME1ENzI0NWFObjAzeE40VjQ?oc=5",
-   "source": "valuepress",
-   "feed": "中古マンション",
-   "date": "2026-12-21T05:00:00.000Z",
-   "tags": [
-    "맨션"
-   ]
-  },
-  {
-   "title": "米住宅ローン金利７％超え ３０年固定、政権に痛手 - 山陽新聞",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fcUMxZnVCclZvUTMzOGlLaWd5WnBZVGFScV9Gbi11dHA3ZlV1S3hBc1NiV05TREs5Tk11dXJuVGNlX3I4VWVycExxbVRpNkNFTVlXTHJPR1RzWDhy?oc=5",
-   "source": "山陽新聞",
-   "feed": "住宅ローン 金利",
-   "date": "2026-12-21T04:47:18.000Z",
-   "tags": [
-    "대출"
-   ]
-  },
-  {
-   "title": "（金研ニュースレター）Economics of Payments XV conference",
-   "link": "http://www.boj.or.jp/about/release_2026/rel261221a.htm",
-   "source": "日本銀行 新着",
-   "feed": "日本銀行 新着",
-   "date": "2026-12-21T04:00:00.000Z",
-   "tags": []
-  },
-  {
-   "title": "東京23区の中古マンション価格、11月は1億2152万円で6か月連続下落 - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdXQ0aVVZcUNGbWV6ZS1SRnc2VU1pVHM5QnZ1VVB5d0hmT1lNYlhxTmxHXzFGYXhqdlpXVEg4aDMtS3hXRlRmREFTaTNnTFR4ZjJfbks5QjY4Qi1WU0t4eFU4bWJ5TlJWNG5QQzNPaEFYNzdQMjA3ZjdQd3BzRDZiLUNNQm5MNWZEQjBueFBXTUtYbEJackNNUmhJNTV5Y2tNMnNOckp3?oc=5",
-   "source": "Traders Union",
-   "feed": "中古マンション",
-   "date": "2026-12-21T03:49:32.000Z",
-   "tags": [
-    "맨션"
-   ]
-  },
-  {
-   "title": "首都圏の中古マンション価格、2年半ぶり下落、 都心の下落が影響 - Yahoo!ニュース",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BVXdGT1o5djB5N0NyZUV1enpoeGlqLXhKMHMtanVjQ01CaWZSYVpvUjJYMUsxS0hLLUl2S0JxUmJ3bFl6ZWtoZkJqeVZuVm9a?oc=5",
-   "source": "Yahoo!ニュース",
-   "feed": "中古マンション",
-   "date": "2026-12-21T03:01:02.000Z",
-   "tags": [
-    "맨션"
-   ]
-  },
-  {
-   "title": "【品川区】10年後の地価上昇率No.1は、人工島の大規模団地「八潮パークタウン」 海と森に囲まれた - ダイヤモンド不動産研究所",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oZGsyVTF0cWRENHdHMDBCTDFyRExpWUs4X3dTLTJKdFprOUp2b2pVMmFNU1RmM2xZcEF6OFh5czdGR2pWMHNBeFlMZzJrc1hnZ1hUWEFJLUc?oc=5",
-   "source": "ダイヤモンド不動産研究所",
-   "feed": "地価",
-   "date": "2026-12-21T03:00:00.000Z",
-   "tags": [
-    "금리↑",
-    "지가"
-   ]
   }
  ],
- "updatedAt": "2026-12-29T20:03:11.183Z",
+ "updatedAt": "2026-12-30T06:39:35.582Z",
  "log": [
-  "2026-11-17T01:52:51.663Z 수집 시작",
   "2026-11-17T01:52:58.770Z 뉴스 실패 地価: HTTP 429",
   "2026-11-17T01:52:59.198Z 뉴스 실패 マンション価格: HTTP 429",
   "2026-11-17T01:52:59.527Z 뉴스 실패 中古マンション: HTTP 429",
@@ -4751,7 +4769,8 @@
   "2026-12-28T06:47:46.549Z 수집 시작",
   "2026-12-28T22:34:41.540Z 수집 시작",
   "2026-12-29T07:16:25.919Z 수집 시작",
-  "2026-12-29T20:03:04.739Z 수집 시작"
+  "2026-12-29T20:03:04.739Z 수집 시작",
+  "2026-12-30T06:39:29.222Z 수집 시작"
  ],
  "jgbHistory": [
   {
@@ -6054,7 +6073,7 @@
    "value": 2.5,
    "snippet": "総合指数 は2025年を100として103.6 前年同月比は2.5%の上昇 (2) 生鮮食品を除く総合指数 は103.7 前年同月比は2.6％の上昇 (3) 生鮮食品及びエネルギーを除く総合指数 は103.4 前年同月比は2.2%の上昇 次回の公表日は、 公表予定 をご覧ください。 今月の結果（冊子） 2025年基準 ",
    "ok": true,
-   "at": "2026-12-29T20:03:04.742Z",
+   "at": "2026-12-30T06:39:29.224Z",
    "error": null
   },
   "cpi_core": {
@@ -6067,7 +6086,7 @@
    "value": 2.6,
    "snippet": "生鮮食品を除く総合指数 は103.7 前年同月比は2.6％の上昇 (3) 生鮮食品及びエネルギーを除く総合指数 は103.4 前年同月比は2.2%の上昇 次回の公表日は、 公表予定 をご覧ください。 今月の結果（冊子） 2025年基準 消費者物価指数 全国 2026年（令和8年）11月分（PDF：431KB） 『都市階",
    "ok": true,
-   "at": "2026-12-29T20:03:04.742Z",
+   "at": "2026-12-30T06:39:29.224Z",
    "error": null
   },
   "boj": {
@@ -6080,7 +6099,7 @@
    "value": 1.5,
    "snippet": "無担保コールレート（O/N物）：1.5％程度で推移するよう促す 金融市場調節実績（オペレーション） 〒103-0021 東京都中央区日本橋本石町2-1-1（ 所在地 ） 電話 03-3279-1111（代表） 各種窓口・手続き 損傷したお金の引換え窓口 外為法に関する手続き 国庫金・国債の窓口 組織情報 日本銀行の組織",
    "ok": true,
-   "at": "2026-12-29T20:03:04.742Z",
+   "at": "2026-12-30T06:39:29.224Z",
    "error": null
   },
   "boj_next": {
@@ -6094,7 +6113,7 @@
    "text": "2027年1月21日、22日",
    "snippet": "次回金融政策決定会合（予定） 2027年1月21日、22日",
    "ok": true,
-   "at": "2026-12-29T20:03:04.742Z",
+   "at": "2026-12-30T06:39:29.224Z",
    "error": null
   }
  }
