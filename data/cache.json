@@ -10,7 +10,7 @@
    "asOf": "R8.12.25",
    "snippet": "基準日 R8.12.25 10年 2.765%",
    "ok": true,
-   "at": "2026-12-31T19:55:43.470Z",
+   "at": "2027-01-01T07:03:25.937Z",
    "error": null
   },
   "flat35": {
@@ -25,7 +25,7 @@
    "value": 3.85,
    "snippet": "最頻金利 ※融資率9割以下・新機構団信付 当初5年間 6年目以降 年 2.85 % 年 3.85 % 年 2.53 % 年 3.53 % 年 3.18 % 年 4.18 % ※金融機関の提供する金利で最も多いもの ※当初5年間の金利は、計4ポイントを適用し、年1.0％引き下げられた場合の金利を表示しています。 ポイント",
    "ok": true,
-   "at": "2026-12-31T19:55:43.470Z",
+   "at": "2027-01-01T07:03:25.937Z",
    "error": null
   },
   "mufg_var": {
@@ -39,7 +39,7 @@
    "value": 1.445,
    "snippet": "変動金利 市場金利の変化により金利を見直しします。借入時の金利を抑えたい方におススメです。 【ずーっと一律優遇コース】適用金利 変動金利 年 1.445 % （店頭表示金利 年3.625%） 完済まで店頭表示金利より 年▲2.18% です。固定金利に変更後も、引下幅は変わりません。 固定金利 選択した固定期間の金利・返",
    "ok": true,
-   "at": "2026-12-31T19:55:43.470Z",
+   "at": "2027-01-01T07:03:25.937Z",
    "error": null
   },
   "jibun_var": {
@@ -53,7 +53,7 @@
    "value": 1.68,
    "snippet": "変動金利 全期間引下げプラン＜1月にお借り入れの場合＞ 金利重視の方 一般団信限定金利 （特約なし） 年 1.680 ％ 保障重視の方 がん50％保障団信 （特約あり） 年 1.734 ％ 2027/01/01 現在 51歳以上のお客さまの金利 金利の詳細はこちら 物件価格の80％超でお借り入れの場合、表示の金利に年0",
    "ok": true,
-   "at": "2026-12-31T19:55:43.470Z",
+   "at": "2027-01-01T07:03:25.937Z",
    "error": null
   },
   "mufg_fix10": {
@@ -67,7 +67,7 @@
    "value": 3.43,
    "snippet": "固定10年 年 3.43 % （店頭表示金利 年6.21%） 固定20年 年 4.20 % （店頭表示金利 年7.93%） 当初固定期間終了後は、固定3年はその時点の店頭表示金利より 年▲1.80% 、固定10年・固定20年はその時点の店頭表示金利より 年▲1.55% です。 全期間固定金利 完済までの金利・返済額を確",
    "ok": true,
-   "at": "2026-12-31T19:55:43.470Z",
+   "at": "2027-01-01T07:03:25.937Z",
    "error": null
   }
  },
@@ -485,9 +485,38 @@
    "mufg_var": 1.445,
    "jibun_var": 1.68,
    "mufg_fix10": 3.43
+  },
+  {
+   "at": "2027-01-01T07:03:25.937Z",
+   "jgb10": 2.765,
+   "flat35": 3.85,
+   "mufg_var": 1.445,
+   "jibun_var": 1.68,
+   "mufg_fix10": 3.43
   }
  ],
  "news": [
+  {
+   "title": "国交省が住宅ローン対策パッケージを発表 金利優遇拡大や新商品で選択肢を拡充へ - リヴプラス",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xRGFuVEFsZjRETE9wd3c1dHl5SDNPN2k4b25Kd2VYRGNDT0ItU1pQSUdmT1E1MFBqLXk2TDVsMTJ1N3RzVms1YUxLV0Jhc2p3OUE?oc=5",
+   "source": "リヴプラス",
+   "feed": "住宅ローン 金利",
+   "date": "2027-01-01T06:05:32.000Z",
+   "tags": [
+    "대출"
+   ]
+  },
+  {
+   "title": "米30年物住宅ローン金利が7.25%に上昇、15週連続で7%台 - BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rN1ZQQnJQQ3RQQ1BMdW1GQnBPMVVOVFQxX3p4YkJHUVpIRmd6a2ZQVS0yOUJXVEFScHctY0p3d0thWmUtWldHSm12djkybkQtcmZCUjhUTWdoUmI0eE5KaGlvSEZwX1AxU0Fvd2lhMWxxNzB0?oc=5",
+   "source": "BigGo ファイナンス",
+   "feed": "住宅ローン 金利",
+   "date": "2026-12-31T21:55:00.000Z",
+   "tags": [
+    "금리↑",
+    "대출"
+   ]
+  },
   {
    "title": "日銀が年内3度目の利上げ 預金200万円の預け替えを試算 - ライブドアニュース",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1d3lsemRqdzlHWG4yb093RmUxTC01Yjl0SmhVWl9PVWVzSkV2M0VzYVFZZks2RER0WVk1eVFsWnhzbXc5M2dVSUtVelVmU3Z5Mk1uX1ZPNVN4ZlRDVFgw?oc=5",
@@ -508,17 +537,6 @@
    "tags": [
     "금리↑",
     "대출"
-   ]
-  },
-  {
-   "title": "〔展望2027〕日銀利上げ局面終了が視野、長期金利は3％付近を天井に後半低下へ - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQVozckpHSUUzWVdMRlh4QUxLNG1yTXVMMlNDUUpzQjk3emFsMk1Gcnh4dWxPRHVGajRnTThvY2M3V2hyaHNzalVEeS1UWVJrT1FzQ2FJQTNza2xQNkMzQ1c2NjhTT2dvelpkbW1sd19rOS04UktSTlYxWkVoYkhGQUs0SkhMdG9YRV9hd0M3NU4?oc=5",
-   "source": "Reuters",
-   "feed": "日銀 利上げ",
-   "date": "2026-12-31T12:19:39.000Z",
-   "tags": [
-    "금리↑",
-    "일본은행"
    ]
   },
   {
@@ -584,6 +602,17 @@
    ]
   },
   {
+   "title": "「日銀短観」から探る、利上げが設備投資に与える影響 経済統計の見方 野村證券・伊藤勇輝 - 野村證券",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93YXNBOTlIYXZZdjVkenF0emdpYWR3S0x4YXNZNF82NVFCUm9Nal9zYXdoMEdiMTVlX3U2aHQ3RFJUdVJQT1NnWmsxYnQ0UHEzSzNDVzAyVnRtZkNjdFRz?oc=5",
+   "source": "野村證券",
+   "feed": "日銀 利上げ",
+   "date": "2026-12-31T05:21:14.000Z",
+   "tags": [
+    "금리↑",
+    "일본은행"
+   ]
+  },
+  {
    "title": "【2026年の金利】日銀の利上げは3回、長期金利は約30年ぶりの3％台に。預金・個人向け国債・社債はどう変わった？（LIMO） - Yahoo!ニュース",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12S2tZeDVSWndaTm0wZWdybDBNOUx0NXdKeElaQUpXbXcwNlh6S2FEXzNvX0d3bHdkMFlzcW5ObGhqR2czWEpwYjZfSU04V3FlRDE4ZDdpbUtJcGNQNVdsQW9udkNNMVJBTEdWSVBLS2NrMllfVFdwMFlCSl9CcW8?oc=5",
    "source": "Yahoo!ニュース",
@@ -628,6 +657,17 @@
    ]
   },
   {
+   "title": "〔展望2027〕日銀利上げ局面終了が視野、長期金利は3％付近を天井に後半低下へ - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQVozckpHSUUzWVdMRlh4QUxLNG1yTXVMMlNDUUpzQjk3emFsMk1Gcnh4dWxPRHVGajRnTThvY2M3V2hyaHNzalVEeS1UWVJrT1FzQ2FJQTNza2xQNkMzQ1c2NjhTT2dvelpkbW1sd19rOS04UktSTlYxWkVoYkhGQUs0SkhMdG9YRV9hd0M3NU4?oc=5",
+   "source": "Reuters",
+   "feed": "日銀 利上げ",
+   "date": "2026-12-30T22:59:00.000Z",
+   "tags": [
+    "금리↑",
+    "일본은행"
+   ]
+  },
+  {
    "title": "住宅ローン金利 大手３行が下げ - 下野新聞社",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pck1HOUN1QVl2eVctdHYxekoyOHNNaG5KT3RJWFRvd3lkMHNrZkNnNm12bGRsT0t2eHpzdHF3NjhOTFFOeF83NHdSY0NkYXllYW1QVUlMb3RYU1U?oc=5",
    "source": "下野新聞社",
@@ -649,11 +689,11 @@
    ]
   },
   {
-   "title": "日銀の利上げだけでは金融正常化は終わらない、異次元緩和“負の遺産”と「量的引き締め」を急ぐべき理由 - Yahoo!ニュース",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XSkZXdGoxRkpvcW9KX3A5eWxCQUUzMW9wZU4tOEFveG9pLV9VMGNqQ2FYbEtaUkYtM0pzLWhpVDRjdUJMT0NjMVBoV0FVb0ppRWtzWGthbGpJLUhUWFVOc21mZnpNOE1weTJ5akdUSnpLcFgzcjJTbmVRQm9zZmc?oc=5",
-   "source": "Yahoo!ニュース",
+   "title": "日銀の利上げだけでは金融正常化は終わらない、異次元緩和“負の遺産”と「量的引き締め」を急ぐべき理由 - オリコンニュース",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VLXV1NzhpTzhtWE1MYU5jN3FoRGQ5aU4zejhOY0dSV1VuNWx6cGdyX1JUQ0haZW5PMEJlQm9WOHl1MnVraktsYmNXLWZ6bkdULUJ3?oc=5",
+   "source": "オリコンニュース",
    "feed": "日銀 利上げ",
-   "date": "2026-12-30T19:12:16.000Z",
+   "date": "2026-12-30T19:10:00.000Z",
    "tags": [
     "금리↑",
     "일본은행"
@@ -800,6 +840,18 @@
    ]
   },
   {
+   "title": "住宅ローン固定型、3行金利下げ 来年1月、りそな変動引き上げ - 北海道新聞デジタル",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IVmw1YVZUTFo5M1Nxc2FDbUZmaG03ODZsUzZzMWZfWWE1cUg5eUxCc2VCTTBDdUh0aU9RLUpyazhUOFgxQ2phOG5SajNkM2x1MUx6UkxHNkhGQQ?oc=5",
+   "source": "北海道新聞デジタル",
+   "feed": "住宅ローン 金利",
+   "date": "2026-12-30T08:34:42.000Z",
+   "tags": [
+    "금리↑",
+    "금리↓",
+    "대출"
+   ]
+  },
+  {
    "title": "住宅ローン固定型、３行金利下げ 来年１月、りそな変動引き上げ（共同通信） - 熊本日日新聞社",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YOHVlV3ROYzBQbDFBa1JsS0QyYndLaElleXMtV3pKUTRNZ0JVOWpvTXVZajZBZXFFY0FHMzhNSjZIcDA0dm1JQ2d4dGJjSnc?oc=5",
    "source": "熊本日日新聞社",
@@ -856,29 +908,6 @@
     "금리↑",
     "금리↓",
     "대출"
-   ]
-  },
-  {
-   "title": "住宅ローン固定型、3行金利下げ 来年1月、りそな変動引き上げ - Infoseek",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3aTM2YWVHcmJMY2dRUnV4ZmQxMGhoZ25mTUdyeTg0Mk1uYm5iRGozeEJSaFVsVVJnaC1yUXduZVlmNWNtV1VfOUE5RjczUGYwenpsVGlZbWwzbnUtUGJ2QkhuVFBHZDdFakZjSjB3?oc=5",
-   "source": "Infoseek",
-   "feed": "住宅ローン 金利",
-   "date": "2026-12-30T08:26:00.000Z",
-   "tags": [
-    "금리↑",
-    "금리↓",
-    "대출"
-   ]
-  },
-  {
-   "title": "「日銀短観」から探る、利上げが設備投資に与える影響 経済統計の見方 野村證券・伊藤勇輝 - 野村證券",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93YXNBOTlIYXZZdjVkenF0emdpYWR3S0x4YXNZNF82NVFCUm9Nal9zYXdoMEdiMTVlX3U2aHQ3RFJUdVJQT1NnWmsxYnQ0UHEzSzNDVzAyVnRtZkNjdFRz?oc=5",
-   "source": "野村證券",
-   "feed": "日銀 利上げ",
-   "date": "2026-12-30T08:17:13.000Z",
-   "tags": [
-    "금리↑",
-    "일본은행"
    ]
   },
   {
@@ -1026,10 +1055,10 @@
   },
   {
    "title": "米住宅ローン金利７％超え ３０年固定、政権に痛手 - 山陽新聞",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RLWthcHhxczM4Q1VXai0xT0tpUlBPaGx4RHgxbVFjYThMc0JqNEFibml3SUl5dmZHdFkta2Ric0E5bXdXZTlkWlhCX1loWUVWdU9XdEM2ZTZiVmYw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16QUZLbVlZcVpMMGwxX2ZCTUUwejBuX1ZoMUpUb3lQNk12VGNuWXcyV281Z09RNS05UnVDeUdOeDhub2JLV3hUa09pYmFwY3NZRjlmUGMwa0ZlM0hiQlI0WW1jaDZIcnlXUThj?oc=5",
    "source": "山陽新聞",
    "feed": "住宅ローン 金利",
-   "date": "2026-12-29T22:28:53.000Z",
+   "date": "2026-12-29T21:04:55.000Z",
    "tags": [
     "대출"
    ]
@@ -2630,17 +2659,6 @@
    ]
   },
   {
-   "title": "日銀は「普通」の利上げペースへ 2027年の利上げ局面終了後、超長期金利の低下を予想 野村證券・宍戸知暁 - 野村證券",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MZWVXNWxHQ1VPREtUZmFGQ3Q2U0M2Wmx1QmJtTXpNaGR6OGNFanlwMVdqUDdXcHpKWVEtd3ktZ3ZBRHVCLWVldGd3WHE0QzVkN01rVENmVUpqREdGOTZZ?oc=5",
-   "source": "野村證券",
-   "feed": "日銀 利上げ",
-   "date": "2026-12-25T08:00:00.000Z",
-   "tags": [
-    "금리↑",
-    "일본은행"
-   ]
-  },
-  {
    "title": "日銀短観から見える物価の頭打ち感 企業の積極的な価格転嫁姿勢に変化の兆しか 野村證券・岩下真理 - 野村證券",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DeWgxLWYwbktfWG1vSGttT2xkT01jS2ptNk1tazVfcmF4N0QwbTJrcm5VNTR1em1iR2VWYkxtZVRMenJsVFcxdU5lNTNpUGxOZFJBRjZKaThQSEdla0tr?oc=5",
    "source": "野村證券",
@@ -2685,7 +2703,7 @@
   },
   {
    "title": "国土交通省が「住宅ローン対策パッケージ」取りまとめ より低金利の新しい住宅ローン開発や「フラット35」金利引き下げが軸 - TBS NEWS DIG",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUXYwWW1PRXBVU0oybW8wZlBxcUl6cHN5cnU1TUZ2QVVkVTZjb0hhaWEtSllNN21BRjltQW1paDJwd3k5bVd5WVJXNHJzUTd4c3NXM1c3MmtYR1BiYzB3NTRrcVdDdGR3YWc0bEQzODBmSHhiVFR5OUtRUWQ0al9KZG91Yk84SUNyVklCbQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIRHU3SlhtR2JGQjRQaHk5d2xCWmhQdjhyZ0RlU0lXdFEwRXV0ajdiRmZjeEE5QUFBajliMGdxYjZZUXBuNHMtSTVLYTAzNFN1Vk50bmFZclNaeU54X1dpRUNFY2Y5OVM4OE9tZldmSUJsOVhk?oc=5",
    "source": "TBS NEWS DIG",
    "feed": "住宅ローン 金利",
    "date": "2026-12-25T07:36:39.000Z",
@@ -4612,17 +4630,6 @@
    ]
   },
   {
-   "title": "利上げは日銀が適切に判断、全体的な影響は中立的＝経団連会長 - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMERzaXRtdlFCQXhWcUpTLWRtUWpWc2s2a2ZyQ3hYdGhWUWZpN2h2WmR2VUZmLWV1ZWp4bU5tZjk3T00teEw0VUU3RVRaU1BTVjhTMEFqNU5Uem9PUncxenEwZFJTZ1lFamVxYS1DTV9UOG1lV2NsQ2RjU294NzJXeDRyeDNTZmtpR2tDcjZ5YkY?oc=5",
-   "source": "Reuters",
-   "feed": "日銀 利上げ",
-   "date": "2026-12-22T08:00:00.000Z",
-   "tags": [
-    "금리↑",
-    "일본은행"
-   ]
-  },
-  {
    "title": "マクロスコープ：日銀利上げ、中小企業に迫る経営の選択 重み増す金利負担 - Reuters",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcUtIT1JIMW9CWmExMXlRd0NWZXRMWEdWVlAzc3NKVmZnSVpsU2h6ZUNXRXRFeF9sQ3Q1S2QwZl9TU0lZcVhpc2ZQQzV5bjFvZkIzSGd2aW1jOEpmS3ZhNWxiQ25EdVhSNXRjcTZULXdzbUtsMmNjb3VVcXZMdWtlVGhqdm5qUQ?oc=5",
    "source": "Reuters",
@@ -4666,6 +4673,17 @@
    ]
   },
   {
+   "title": "利上げは日銀が適切に判断、全体的な影響は中立的＝経団連会長 - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMERzaXRtdlFCQXhWcUpTLWRtUWpWc2s2a2ZyQ3hYdGhWUWZpN2h2WmR2VUZmLWV1ZWp4bU5tZjk3T00teEw0VUU3RVRaU1BTVjhTMEFqNU5Uem9PUncxenEwZFJTZ1lFamVxYS1DTV9UOG1lV2NsQ2RjU294NzJXeDRyeDNTZmtpR2tDcjZ5YkY?oc=5",
+   "source": "Reuters",
+   "feed": "日銀 利上げ",
+   "date": "2026-12-22T08:00:00.000Z",
+   "tags": [
+    "금리↑",
+    "일본은행"
+   ]
+  },
+  {
    "title": "視る日経！ニュースNEXT【マンション価格変調！買い時はいつ？/銀行・証券一体化】 - テレビ東京",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbllTNExJRE9SUF93UnZkTmt2NlJHM0xMT1pRNjFEdFg1RzFkdEhVSko4WGxuS1Fwd1ZSQ0pWRXlEMVZiQ2pzZXlmTlpqWHA3bERieFZhVENtUVZxVFdPbTRHUkdPVlMteHpsQlMzWjlmcnJfQlVsYmF1dy1qZFRNcnc1QVVGSlJIRVpYc1BtWWN1Zw?oc=5",
    "source": "テレビ東京",
@@ -4685,22 +4703,10 @@
     "금리↑",
     "일본은행"
    ]
-  },
-  {
-   "title": "日銀の利上げは高市政権の倒閣運動？ 現役世代の負担増を指摘 - 文化放送",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9iaU5IUUNkS0wtMk5XVXZLOFVHMExVVUM0bEJVTlZYWWtuQ1hGSElzcXNvX0xTanhnUGE3OVExbmVyX0I5LXotUFl2UFhXeDZiZk5PZlVB?oc=5",
-   "source": "文化放送",
-   "feed": "日銀 利上げ",
-   "date": "2026-12-22T07:42:41.000Z",
-   "tags": [
-    "금리↑",
-    "일본은행"
-   ]
   }
  ],
- "updatedAt": "2026-12-31T19:56:10.614Z",
+ "updatedAt": "2027-01-01T07:03:31.203Z",
  "log": [
-  "2026-11-18T00:59:35.716Z 수집 시작",
   "2026-11-18T15:44:58.222Z 수집 시작",
   "2026-11-19T00:27:16.891Z 수집 시작",
   "2026-11-19T15:50:45.696Z 수집 시작",
@@ -4799,7 +4805,8 @@
   "2026-12-30T19:38:27.817Z 수집 시작",
   "2026-12-31T06:35:29.808Z 수집 시작",
   "2026-12-31T19:55:43.467Z 수집 시작",
-  "2026-12-31T19:56:10.603Z 뉴스 실패 日本銀行 新着: The operation was aborted due to timeout"
+  "2026-12-31T19:56:10.603Z 뉴스 실패 日本銀行 新着: The operation was aborted due to timeout",
+  "2027-01-01T07:03:25.934Z 수집 시작"
  ],
  "jgbHistory": [
   {
@@ -6102,7 +6109,7 @@
    "value": 2.5,
    "snippet": "総合指数 は2025年を100として103.6 前年同月比は2.5%の上昇 (2) 生鮮食品を除く総合指数 は103.7 前年同月比は2.6％の上昇 (3) 生鮮食品及びエネルギーを除く総合指数 は103.4 前年同月比は2.2%の上昇 次回の公表日は、 公表予定 をご覧ください。 今月の結果（冊子） 2025年基準 ",
    "ok": true,
-   "at": "2026-12-31T19:55:43.470Z",
+   "at": "2027-01-01T07:03:25.937Z",
    "error": null
   },
   "cpi_core": {
@@ -6115,7 +6122,7 @@
    "value": 2.6,
    "snippet": "生鮮食品を除く総合指数 は103.7 前年同月比は2.6％の上昇 (3) 生鮮食品及びエネルギーを除く総合指数 は103.4 前年同月比は2.2%の上昇 次回の公表日は、 公表予定 をご覧ください。 今月の結果（冊子） 2025年基準 消費者物価指数 全国 2026年（令和8年）11月分（PDF：431KB） 『都市階",
    "ok": true,
-   "at": "2026-12-31T19:55:43.470Z",
+   "at": "2027-01-01T07:03:25.937Z",
    "error": null
   },
   "boj": {
@@ -6128,7 +6135,7 @@
    "value": 1.5,
    "snippet": "無担保コールレート（O/N物）：1.5％程度で推移するよう促す 金融市場調節実績（オペレーション） 〒103-0021 東京都中央区日本橋本石町2-1-1（ 所在地 ） 電話 03-3279-1111（代表） 各種窓口・手続き 損傷したお金の引換え窓口 外為法に関する手続き 国庫金・国債の窓口 組織情報 日本銀行の組織",
    "ok": true,
-   "at": "2026-12-31T19:55:43.470Z",
+   "at": "2027-01-01T07:03:25.937Z",
    "error": null
   },
   "boj_next": {
@@ -6142,7 +6149,7 @@
    "text": "2027年1月21日、22日",
    "snippet": "次回金融政策決定会合（予定） 2027年1月21日、22日",
    "ok": true,
-   "at": "2026-12-31T19:55:43.470Z",
+   "at": "2027-01-01T07:03:25.937Z",
    "error": null
   }
  }
